@@ -60,9 +60,11 @@ The Power BI dashboard provides:
 - Store-level analysis
 - Product-level error analysis
 
-## Repository Structure
-
-...
+## Next Steps
+Compare the XGBoost forecasting model with an ARIMA benchmark.
+Evaluate both models using MAE and RMSE on the same validation period.
+Analyze which approach performs better for different products and stores.
+Further improve the inventory optimization strategy based on the model comparison.
 
 ## Dataset
 
